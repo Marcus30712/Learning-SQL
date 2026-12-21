@@ -7,7 +7,7 @@ A free SQL course for your phone. In 5–10 minutes a day with Dueogi, the littl
 
 > **The app itself is Korean-only for now.** Lessons, buttons and Dueogi's lines are all in Korean. This page is an English overview.
 
-**▶ [Open the app](https://fullcharge13.github.io/Learning-SQL/)** · Free · No sign-up · Korean only
+**▶ [Open the app](https://marcus30712.github.io/Learning-SQL/)** · Free · No sign-up · Korean only
 
 <p align="center"><img src="docs/img/card-en-01.png" alt="Card 1: Learn SQL on your phone, 10 minutes a day, with Dueogi (app screens are in Korean)" width="100%"></p>
 <p align="center"><img src="docs/img/card-en-02.png" alt="Card 2: Build SQL from cards with no typing, then run and grade it for real: 17 chapters, 121 lessons (36 bonus), 1,564 questions (app screens are in Korean)" width="49%"> <img src="docs/img/card-en-03.png" alt="Card 3: Dueogi's Stall: 15 requests, 5 upgrades, 6 automation slots (app screens are in Korean)" width="49%"><br><img src="docs/img/card-en-04.png" alt="Card 4: Analysis Report Workshop, badges and outfits: 5 reports, 18 badges, 10 outfits (app screens are in Korean)" width="49%"> <img src="docs/img/card-en-05.png" alt="Card 5: Start now, and add it to your Home Screen" width="49%"></p>
@@ -38,7 +38,7 @@ Details for each space: [docs/play.md](docs/play.md) (in Korean)
 
 ## Getting started
 
-1. On your phone, **[open the app](https://fullcharge13.github.io/Learning-SQL/)**. Everything on screen is in Korean.
+1. On your phone, **[open the app](https://marcus30712.github.io/Learning-SQL/)**. Everything on screen is in Korean.
 2. Keep it like an app: on iPhone, Safari → Share → “Add to Home Screen”; on Android, Chrome menu (⋮) → “Add to Home screen”.
 3. Once opened, it works offline (the SQL engine is saved on your phone too). Progress lives only on that phone, so use *Export save* in Settings before you switch phones.
 
@@ -58,7 +58,7 @@ Full run instructions, test tools, folder layout, the practice database and know
 ## Credits
 
 - **Dueogi** is an original character made for this app. The name comes from *dueoksini*, a spirit in Korean folklore, but Dueogi is never presented as that spirit, and folklore details are limited to what was checked in a dictionary (`docs/lore-sources.md`).
-- **Base code**: started from the same author's Ria & Python! v0.9 ([Fullcharge13/Learning-Python](https://github.com/Fullcharge13/Learning-Python)), swapping the Python runner for sql.js, Professor Ria for Dueogi, and the lessons for SQL.
+- **Base code**: started from the same author's Ria & Python! v0.9 ([Marcus30712/Learning-Python](https://github.com/Marcus30712/Learning-Python)), swapping the Python runner for sql.js, Professor Ria for Dueogi, and the lessons for SQL.
 - **Lesson text, questions and the market data** are all newly written. Two repositories were used only to shape chapter order and question types; no text, questions or data were copied from them:
   - `cybergeekgyan/SQL-for-Data-Scientists`: topic list only. The textbook PDF in that repository looked like an unauthorized copy, so it was never opened.
   - `krishnaik06/The-Grand-Complete-Data-Science-Materials`: only the *types* of MySQL interview questions (Nth most expensive, finding duplicates, top per group, median). That repository is GPL-2, so nothing was copied.

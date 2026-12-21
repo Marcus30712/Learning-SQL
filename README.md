@@ -5,7 +5,7 @@
 
 도깨비 장터의 장부 담당 **두억이**와 하루 5~10분, 휴대폰 브라우저에서 SQL을 「장터 장부 펼치기」부터 「장터 분석 실전」까지 배우는 무료 학습 웹앱이에요. **타자를 치지 않아요.** SQL 카드를 눌러 문장을 조립하면 브라우저 안에서 진짜로 실행하고, 결과 표를 정답과 비교해 바로 채점해요.
 
-**▶ [앱 바로 열기](https://fullcharge13.github.io/Learning-SQL/)** · 무료 · 회원가입 없음
+**▶ [앱 바로 열기](https://marcus30712.github.io/Learning-SQL/)** · 무료 · 회원가입 없음
 
 <p align="center"><img src="docs/img/card-01.png" alt="카드 1: 하루 10분, 폰으로 배우는 SQL — 학습 길 화면과 두억이" width="100%"></p>
 <p align="center"><img src="docs/img/card-02.png" alt="카드 2: 타자 없이 카드로 SQL 조립, 진짜로 실행해 채점 — 17장 · 레슨 121(심화 36 포함) · 문제 1,564" width="49%"> <img src="docs/img/card-03.png" alt="카드 3: 두억이의 가게 — 의뢰 15 · 성장 5 · 칸 6" width="49%"><br><img src="docs/img/card-04.png" alt="카드 4: 분석 보고서 공방과 배지·의상 — 보고서 5 · 배지 18 · 의상 10" width="49%"> <img src="docs/img/card-05.png" alt="카드 5: 지금 바로 시작 — 주소와 홈 화면에 추가 방법" width="49%"></p>
@@ -34,7 +34,7 @@
 
 ## 시작하기
 
-1. 휴대폰에서 **[앱 열기](https://fullcharge13.github.io/Learning-SQL/)**
+1. 휴대폰에서 **[앱 열기](https://marcus30712.github.io/Learning-SQL/)**
 2. 앱처럼 두기: 아이폰은 사파리 → 공유 → 「홈 화면에 추가」, 안드로이드는 크롬 메뉴(⋮) → 「홈 화면에 추가」
 3. 한 번 열면 오프라인에서도 돼요(SQL 실행기도 휴대폰에 저장돼요). 진도는 그 휴대폰에만 저장되니, 바꾸기 전에는 설정의 「저장 내보내기」로 옮겨요.
 
@@ -54,7 +54,7 @@ npm test               # 단위 시험
 ## 출처와 독창성
 
 - **두억이**는 이 앱을 위해 새로 만든 **창작 캐릭터**예요. 이름은 민속의 「두억시니」에서 따왔지만 같은 존재라고 말하지 않고, 도깨비·두억시니에 관한 것은 사전에서 확인한 것만 썼어요 → [고증 출처](docs/play.md#고증-출처), `docs/lore-sources.md`
-- **바탕 코드**: 같은 사용자의 「리아와 파이썬!」 v0.9 ([Fullcharge13/Learning-Python](https://github.com/Fullcharge13/Learning-Python))를 복사해 Python 실행기를 sql.js로, 리아 교수를 두억이로, 레슨을 SQL로 바꿨어요.
+- **바탕 코드**: 같은 사용자의 「리아와 파이썬!」 v0.9 ([Marcus30712/Learning-Python](https://github.com/Marcus30712/Learning-Python))를 복사해 Python 실행기를 sql.js로, 리아 교수를 두억이로, 레슨을 SQL로 바꿨어요.
 - **레슨 문장·문제·장터 데이터**는 모두 새로 썼어요. 아래 두 저장소는 **장 순서(주제 목차)와 문제 유형을 정하는 참고로만** 썼고, 문장·문제·데이터를 옮기지 않았어요.
   - `cybergeekgyan/SQL-for-Data-Scientists` — 주제 목차만 참고. 저장소 안의 교재 PDF는 무단 복제본으로 보여 **열지 않았어요**.
   - `krishnaik06/The-Grand-Complete-Data-Science-Materials` — MySQL 면접 문제의 **유형**(N번째로 비싼 것, 중복 찾기, 그룹마다 1등, 중앙값)만 참고. 이 저장소는 GPL-2 라이선스라 내용을 **복사하지 않았어요**.

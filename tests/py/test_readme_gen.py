@@ -371,11 +371,11 @@ def test_reference_repos_and_scope():
     assert "cybergeekgyan/SQL-for-Data-Scientists" in text and "주제 목차만 참고" in text and "열지 않았어요" in text
     assert "krishnaik06/The-Grand-Complete-Data-Science-Materials" in text and "GPL-2" in text and "복사하지 않았어요" in text
     assert "문제 유형" in text or "**유형**" in text
-    assert "Fullcharge13/Learning-Python" in text
+    assert "Marcus30712/Learning-Python" in text
     assert "docs/lore-sources.md" in text and "창작 캐릭터" in text and "sql.js" in text and "MIT" in text
     en = _files()["README.en.md"]
     assert "cybergeekgyan/SQL-for-Data-Scientists" in en and "krishnaik06/The-Grand-Complete-Data-Science-Materials" in en
-    assert "GPL-2" in en and "Fullcharge13/Learning-Python" in en and "docs/lore-sources.md" in en
+    assert "GPL-2" in en and "Marcus30712/Learning-Python" in en and "docs/lore-sources.md" in en
 
 
 def test_lore_sources_section():
@@ -490,3 +490,13 @@ def test_develop_doc_lists_card_and_readme_tools():
     dev = _files()["docs/develop.md"]
     assert "python3 tools/readme_cards.py" in dev
     assert "README.en.md" in dev and "docs/curriculum.md" in dev and "docs/play.md" in dev
+
+
+def test_addresses_point_to_current_owner():
+    # 2026-12-21 저장소를 Marcus30712 계정으로 옮김: 만든 문서 어디에도 옛 계정 주소가 남지 않는다
+    assert readme_gen.APP_URL == "https://marcus30712.github.io/Learning-SQL/"
+    assert readme_gen.REPO_URL == "https://github.com/Marcus30712/Learning-SQL"
+    for name, text in _files().items():
+        assert "fullcharge13" not in text.lower(), name
+    assert "marcus30712.github.io/Learning-SQL/" in _files()["README.md"]
+    assert "marcus30712.github.io/Learning-SQL/" in _files()["README.en.md"]

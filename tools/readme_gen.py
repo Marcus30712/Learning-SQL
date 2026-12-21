@@ -39,9 +39,9 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_ROOT = ROOT   # 만든 파일을 쓰고 --check로 비교할 곳(시험에서만 바꿈)
 
-APP_URL = "https://fullcharge13.github.io/Learning-SQL/"  # GitHub Pages 배포 주소(저장소 설정에서 켬)
-REPO_URL = "https://github.com/Fullcharge13/Learning-SQL"
-RIA_URL = "https://github.com/Fullcharge13/Learning-Python"
+APP_URL = "https://marcus30712.github.io/Learning-SQL/"  # GitHub Pages 배포 주소(저장소 설정에서 켬)
+REPO_URL = "https://github.com/Marcus30712/Learning-SQL"
+RIA_URL = "https://github.com/Marcus30712/Learning-Python"
 
 NODE_SCRIPT = r"""
 const root = process.argv[1];
@@ -431,7 +431,7 @@ def build(d):
     w("")
     w("- **두억이**는 이 앱을 위해 새로 만든 **창작 캐릭터**예요. 이름은 민속의 「두억시니」에서 따왔지만 같은 존재라고 말하지 않고, "
       "도깨비·두억시니에 관한 것은 사전에서 확인한 것만 썼어요 → [고증 출처](docs/play.md#고증-출처), `docs/lore-sources.md`")
-    w(f"- **바탕 코드**: 같은 사용자의 「리아와 파이썬!」 v0.9 ([Fullcharge13/Learning-Python]({RIA_URL}))를 복사해 "
+    w(f"- **바탕 코드**: 같은 사용자의 「리아와 파이썬!」 v0.9 ([Marcus30712/Learning-Python]({RIA_URL}))를 복사해 "
       "Python 실행기를 sql.js로, 리아 교수를 두억이로, 레슨을 SQL로 바꿨어요.")
     w("- **레슨 문장·문제·장터 데이터**는 모두 새로 썼어요. 아래 두 저장소는 **장 순서(주제 목차)와 문제 유형을 정하는 참고로만** 썼고, "
       "문장·문제·데이터를 옮기지 않았어요.")
@@ -511,7 +511,7 @@ def build(d):
     w("")
     w("- **Dueogi** is an original character made for this app. The name comes from *dueoksini*, a spirit in Korean folklore, "
       "but Dueogi is never presented as that spirit, and folklore details are limited to what was checked in a dictionary (`docs/lore-sources.md`).")
-    w(f"- **Base code**: started from the same author's Ria & Python! v0.9 ([Fullcharge13/Learning-Python]({RIA_URL})), "
+    w(f"- **Base code**: started from the same author's Ria & Python! v0.9 ([Marcus30712/Learning-Python]({RIA_URL})), "
       "swapping the Python runner for sql.js, Professor Ria for Dueogi, and the lessons for SQL.")
     w("- **Lesson text, questions and the market data** are all newly written. Two repositories were used only to shape chapter order and "
       "question types; no text, questions or data were copied from them:")
@@ -785,7 +785,7 @@ def build(d):
         "SQL 실행기(`sql-wasm.wasm`, 약 670KB)는 처음 한 번 받아야 해요. 그 뒤로는 휴대폰에 저장돼 비행기 모드에서도 돼요. 받기 전에는 카드 조립 화면이 「실행기 준비 중이에요」를 보여 주고, 터치 문제는 계속 풀 수 있어요.",
         "실행은 3초가 넘으면 멈춰요. 그 문제의 정답 SQL이 이 휴대폰에서 1초 넘게 걸리는 느린 기기면 10초까지 한 번 더 기다리고, 그래도 넘으면 「휴대폰이 좀 바빠서 오래 걸렸어요」로 끝내 제출 횟수에 세지 않아요(v0.1.1). 정답 시간은 1초를 넘으면 한 번 더 재서 작은 쪽으로 판정해요. 아주 느린 휴대폰은 한 번 약 25초(극단적으로는 30초 가까이) 기다릴 수 있고, 첫 3초가 지나면 바로 「조금 더 기다려 볼게요」를 보여 줘요. 빠른 기기에서 3초를 넘으면 지금처럼 「너무 오래 걸려서 멈췄어」(ON이 빠진 조인 등) 오답이에요. 실제 느린 휴대폰에서는 아직 확인하지 못했어요.",
         "사파리는 홈 화면에 추가하지 않은 웹사이트의 저장을 7일 동안 방문이 없으면 지울 수 있어요. 홈 화면에 추가를 안내하고, 브라우저에 저장 보존을 요청하며(`navigator.storage.persist`), 설정에 저장 내보내기·가져오기를 두었어요.",
-        "같은 주소(`fullcharge13.github.io`)의 「리아와 파이썬!」과 저장·캐시 이름을 나눴어요(`dueogi-`). 두 앱의 진도는 따로예요.",
+        "같은 주소(`marcus30712.github.io`)의 「리아와 파이썬!」과 저장·캐시 이름을 나눴어요(`dueogi-`). 두 앱의 진도는 따로예요.",
         "SQL 문법은 SQLite 기준이에요. 다른 데이터베이스(MySQL·PostgreSQL)와 다른 동작은 레슨에서 「이 장터에서는」이라고 밝히고, 16장에 비교 카드를 두었어요.",
         "서버가 없어 정답도 앱 파일 안에 들어 있어요. 마음먹고 파일을 열어 보면 볼 수 있어요.",
         "레슨 중간 진행은 24시간 동안만 이어서 할 수 있어요. 다른 휴대폰이나 브라우저로는 이어지지 않아요.",
